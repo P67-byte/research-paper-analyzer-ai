@@ -1,0 +1,96 @@
+====================================================================
+RESEARCH PAPER ANALYZER AI - ENGINEERING STUDY BRIEF
+====================================================================
+
+Paper Title:       Research Paper - Structure, Examples and Writing Guide
+Authors:           Muhammad Hassan
+Publication:       ResearchMethod.net
+Publication Year:  2024
+Citation Count:    Not verifiable from indexed sources
+Source:            https://researchmethod.net/research-paper/
+Analyzed At:       Fri, 11 Dec 2026 18:25:59 GMT
+
+--------------------------------------------------------------------
+1. PROBLEM STATEMENT
+--------------------------------------------------------------------
+Students and early-career researchers frequently struggle to produce rigorous research papers because they treat academic writing as passive information collection rather than a disciplined investigation that aligns a focused research question, appropriate methodology, traceable evidence, and proportionate conclusions.
+
+--------------------------------------------------------------------
+2. ABSTRACT SUMMARY
+--------------------------------------------------------------------
+This guide defines the core elements of a research paper, distinguishes between student assignments and publishable scholarly articles, and categorizes major paper types and structural frameworks including IMRaD. It details a 14-step workflow covering topic narrowing, Boolean literature searching, evidence synthesis, drafting, reverse-outline revision, academic integrity, responsible AI usage, and modern open-science practices.
+
+--------------------------------------------------------------------
+3. RESEARCH METHODOLOGY
+--------------------------------------------------------------------
+The guide presents a structured, 14-step methodological and writing workflow designed to align the research question, evidence, analytical method, and conclusions while adhering to disciplinary conventions and reporting standards.
+
+Methodology Steps:
+  1. Read assignment or journal requirements, narrow a broad field into a focused researchable question, and formulate a thesis, hypothesis, or objective.
+  2. Conduct preliminary research, build a Boolean search strategy with synonyms, evaluate source quality, and record analytical notes in an evidence matrix.
+  3. Select an appropriate research approach (such as survey, experiment, interview, or systematic review) and organize an outline using IMRaD or a discipline-appropriate structure.
+  4. Draft sections in a practical order (tables and figures, methods, results, discussion, introduction, conclusion, abstract, title), integrate evidence analytically, and revise via reverse outlining.
+  5. Audit the final manuscript for logical coherence, citation accuracy, reporting guideline compliance, and responsible AI disclosure.
+
+Evaluation Setup: Demonstrated through a worked qualitative example on undergraduate interpretation of university generative-AI policies (using semi-structured interviews and thematic analysis), alongside alignment matrices and compliance checklists referencing EQUATOR Network, FAIR Principles, CRediT taxonomy, and ICMJE guidelines.
+
+--------------------------------------------------------------------
+4. MAIN ALGORITHMS & TECHNICAL CONCEPTS
+--------------------------------------------------------------------
+1. IMRaD Structure [Paper Architecture]
+   Organizes empirical studies into Introduction, Methods, Results, and Discussion, commonly used in engineering, natural sciences, and medicine, whereas non-empirical papers may use argumentative, historical, conceptual, or review structures.
+
+2. Boolean Search Strategy and Evidence Matrix [Literature Discovery]
+   Combines synonyms with OR and distinct concepts with AND for reproducible database queries, paired with an evidence matrix to synthesize findings, strengths, and limitations rather than listing disconnected summaries.
+
+3. Question-Evidence-Method Alignment [Research Design]
+   Ensures that the research question, data sources, analytical procedure, results, and conclusion are strictly proportionate, preventing errors such as inferring causation from correlational surveys.
+
+4. FAIR Principles and CRediT Taxonomy [Open Science]
+   Encourages making research data and code Findable, Accessible, Interoperable, and Reusable, while documenting multi-author contributions across fourteen standardized roles.
+
+--------------------------------------------------------------------
+5. SYSTEM ARCHITECTURE (MERMAID FLOWCHART)
+--------------------------------------------------------------------
+flowchart TD
+  A["Requirements & Topic Narrowing"] --> B["Preliminary Search & Research Question"]
+  B --> C["Thesis, Hypothesis, or Objectives"]
+  C --> D["Boolean Search & Source Evaluation"]
+  D --> E["Analytical Notes & Evidence Matrix"]
+  E --> F["IMRaD or Disciplinary Outline"]
+  F --> G["Practical-Order Drafting"]
+  G --> H["Reverse-Outline Revision & Audit"]
+
+--------------------------------------------------------------------
+6. KEY FINDINGS & CONCLUSIONS
+--------------------------------------------------------------------
+Key Findings:
+  - (1) A strong research paper is characterized by eight core attributes: focused, evidence-based, analytical, systematic, coherent, transparent, properly documented, and proportionate in its claims.
+  - (2) Not every research paper uses IMRaD; structural organization must match the study design, discipline, and reasoning approach.
+  - (3) AI tools may assist limited tasks such as search-term generation or grammar checking, but cannot be listed as authors and require human verification and disclosure.
+
+Conclusions: The quality of a research paper depends less on following a universal template than on aligning the research question, evidence, method, analysis, and conclusion while maintaining transparency, academic integrity, and human accountability.
+
+--------------------------------------------------------------------
+7. FUTURE RESEARCH: STUDENT ENGINEERING PROJECT IDEAS
+--------------------------------------------------------------------
+Project 1: Automated Research Alignment and Reverse-Outline Auditor
+Description: Build a web tool where students paste their draft sections and receive an automated reverse outline, checking whether the conclusion directly answers the introduction's research question and flagging unsupported causal claims.
+Tech Stack:  Python, FastAPI, React, TypeScript, spaCy
+Possible Improvements:
+  * Add a Claim-Evidence-Analysis-Connection paragraph classifier to highlight unexplained statistics or quotations.
+  * Integrate citation-to-reference-list cross-checking for APA, MLA, and Chicago styles.
+
+Project 2: Interactive Boolean Search Builder and Evidence Matrix Workspace
+Description: Create a literature discovery workspace that helps engineering students map concepts and synonyms into valid Boolean query strings for PubMed, Scopus, or Google Scholar and export structured evidence matrices.
+Tech Stack:  TypeScript, Next.js, PostgreSQL, Tailwind CSS
+Possible Improvements:
+  * Add BibTeX/RIS import via Zotero-compatible metadata parsing with automated DOI verification.
+  * Include thematic clustering to help students synthesize agreements and disagreements across studies.
+
+Project 3: Open-Science and Reporting Guideline Compliance Checker
+Description: Develop a CLI and web pre-submission checker that validates student manuscripts and repositories against PRISMA, CONSORT, or STROBE checklists, FAIR data metadata standards, and CRediT contributor statements.
+Tech Stack:  Python, Streamlit, JSON Schema, GitHub Actions
+Possible Improvements:
+  * Generate a ready-to-submit Data and Code Availability Statement based on repository licensing.
+  * Add an AI-usage disclosure log template aligned with ICMJE recommendations.
