@@ -1,0 +1,6 @@
+{
+  "name": "Research Paper Analyzer AI",
+  "description": "An AI-powered research paper analysis dashboard that helps engineering students break down methodologies, algorithms, Mermaid system architectures, verified metadata, and student project ideas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
